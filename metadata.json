@@ -1,0 +1,6 @@
+{
+  "name": "ChatApp - israt jahan",
+  "description": "Android chat interface built with Capacitor, React, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

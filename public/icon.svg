@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#117A39"/>
+      <stop offset="100%" stop-color="#07441F"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+    <linearGradient id="bladeLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="244" fill="url(#goldGrad)"/>
+  <circle cx="256" cy="256" r="218" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="206" fill="none" stroke="#FACC15" stroke-width="4" opacity="0.55"/>
+
+  <g transform="translate(256,256) rotate(42) scale(1.62)">
+    <path d="M-7,-96 L0,-112 L7,-96 L8,48 L-8,48 Z" fill="url(#bladeLight)" stroke="#854D0E" stroke-width="1.6"/>
+    <line x1="0" y1="-98" x2="0" y2="44" stroke="#FEF9C3" stroke-width="1.8" opacity="0.75"/>
+    <rect x="-26" y="45" width="52" height="10" rx="5" fill="url(#goldGrad)" stroke="#713F12" stroke-width="1.6"/>
+    <rect x="-6" y="55" width="12" height="32" rx="4" fill="#92400E" stroke="#FACC15" stroke-width="1.6"/>
+    <circle cx="0" cy="92" r="9" fill="url(#goldGrad)" stroke="#713F12" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(256,256) rotate(-42) scale(1.62)">
+    <path d="M-7,-96 L0,-112 L7,-96 L8,48 L-8,48 Z" fill="url(#bladeLight)" stroke="#854D0E" stroke-width="1.6"/>
+    <line x1="0" y1="-98" x2="0" y2="44" stroke="#FEF9C3" stroke-width="1.8" opacity="0.75"/>
+    <rect x="-26" y="45" width="52" height="10" rx="5" fill="url(#goldGrad)" stroke="#713F12" stroke-width="1.6"/>
+    <rect x="-6" y="55" width="12" height="32" rx="4" fill="#92400E" stroke="#FACC15" stroke-width="1.6"/>
+    <circle cx="0" cy="92" r="9" fill="url(#goldGrad)" stroke="#713F12" stroke-width="1.6"/>
+  </g>
+</svg>
